@@ -1,6 +1,6 @@
 # Quality-Improved and Property-Preserved Polarimetric Imaging via Complementarily Fusing
 
-By [Chu Zhou](https://fourson.github.io/), Yixing Liu, Chao Xu, [Boxin Shi](http://ci.idm.pku.edu.cn/)
+By Chu Zhou, Yixing Liu, Chao Xu, Boxin Shi
 ![Network](Network.png)
 
 [PDF](https://papers.nips.cc/paper_files/paper/2024/file/f543648b4332a4d8b9e1b72c6b4e2e26-Paper-Conference.pdf) | [SUPP](https://papers.nips.cc/paper_files/paper/2024/file/f543648b4332a4d8b9e1b72c6b4e2e26-Supplemental-Conference.zip)
@@ -17,9 +17,9 @@ Polarimetric imaging is a challenging problem in the field of polarization-based
 * tqdm
 * tensorboardX (for training visualization)
 
-## Pre-trained models
-* We provide the [pre-trained models](https://drive.google.com/file/d/162c3LqijhCOBs9t_bpTYzr5wj7LkW_cs/view?usp=sharing) for inference
-* Please put the downloaded files (`full.pth`) into the `checkpoint` folder
+## Pre-trained model
+
+Download `full.pth` from [OneDrive](https://1drv.ms/f/c/e180bd5b5c33fc7c/IgAaxyRJ_uVmR5HzOxWS34IMAUbXL6HfUTCr6Icu5itw_qk) and save it as `checkpoint/full.pth` under the repository root. Create the `checkpoint/` directory if needed.
 
 ## Inference
 ```
@@ -65,16 +65,26 @@ Note that all config files (`config/*.json`) and the learning rate schedule func
 
 ## Citation
 If you find this work helpful to your research, please cite:
+```bibtex
+@inproceedings{zhou2024quality,
+  title = {Quality-Improved and Property-Preserved Polarimetric Imaging via Complementarily Fusing},
+  author = {Zhou, Chu and Liu, Yixing and Xu, Chao and Shi, Boxin},
+  booktitle = {Advances in Neural Information Processing Systems},
+  pages = {136018--136036},
+  year = {2024}
+}
 ```
-@inproceedings{NEURIPS2024_f543648b,
- author = {Zhou, Chu and Liu, Yixing and Xu, Chao and Shi, Boxin},
- booktitle = {Advances in Neural Information Processing Systems},
- editor = {A. Globerson and L. Mackey and D. Belgrave and A. Fan and U. Paquet and J. Tomczak and C. Zhang},
- pages = {136018--136036},
- publisher = {Curran Associates, Inc.},
- title = {Quality-Improved and Property-Preserved Polarimetric Imaging via Complementarily Fusing},
- url = {https://proceedings.neurips.cc/paper_files/paper/2024/file/f543648b4332a4d8b9e1b72c6b4e2e26-Paper-Conference.pdf},
- volume = {37},
- year = {2024}
+
+We extended this work in [PolFusion+ (IEEE TPAMI 2026)](https://github.com/fourson/PolFusion_plus). If you use the extended framework, please consider citing both papers.
+
+```bibtex
+@article{zhou2026toward,
+  title = {Toward a Unified Complementary Fusion Framework for Robust Polarimetric Imaging},
+  author = {Zhou, Chu and Liu, Yixing and Teng, Minggui and Xu, Chao and Shi, Boxin and Sato, Imari},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  volume = {48},
+  number = {7},
+  pages = {7720--7734},
+  year = {2026}
 }
 ```
